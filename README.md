@@ -1,2 +1,3 @@
 # .github
-Organization profile and shared defaults for corado-mx
+
+Organization profile (`profile/README.md`) and the default community files shared by every corado-mx repository.
