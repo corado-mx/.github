@@ -4,8 +4,7 @@ A personal platform I'm building in the open to deploy and run my own apps on co
 It's a hobby project with production engineering in mind. The plan includes TypeScript services
 with clear boundaries, nightly and stable releases, feature flags, error tracking and automated tests.
 
-It's fully built with AI agents. Claude (through Claude Code) and Gemini (through Antigravity) write the
-code, the tests and the docs, and they review each other's work. I set the direction and approve every change.
+It's built with AI agents: Claude Code and Antigravity do most of the coding, testing and reviewing.
 
 Work has just started. These repositories will appear here as they're set up:
 
