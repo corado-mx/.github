@@ -1,13 +1,13 @@
 # corado-mx
 
-A small platform of my own that deploys and runs my apps at [corado.mx](https://corado.mx).
-It is a hobby project, built in the open with production engineering: hexagonal TypeScript services,
-CI/CD with nightly and stable releases, feature flags, telemetry and automated testing.
+A personal platform I'm building in the open to deploy and run my own apps on corado.mx.
+It's a hobby project with production engineering in mind. The plan includes TypeScript services
+with clear boundaries, nightly and stable releases, feature flags, error tracking and automated tests.
 
-| Repository | What it is |
+Work has just started. These repositories will appear here as they're set up:
+
+| Repository | What it will hold |
 |---|---|
-| `atelier` | The agent kit: skills, model routing and conventions shared by the coding agents |
-| `platform` | The control plane, the shared packages and the skeleton app |
-| `ops` | Infrastructure as code for the server, DNS and backups |
-
-These repositories are being set up and will appear here soon.
+| `atelier` | Shared instructions and conventions for the AI coding agents that help build this project |
+| `platform` | The service that deploys and configures apps, its shared code libraries, and a starter app |
+| `ops` | Server, DNS and backup setup, written as code |
